@@ -61,6 +61,6 @@ aws lambda create-function --function-name lambdaTestFunction --runtime nodejs -
 ```
 ### For updates
 ```bash
+zip lambdaTestFunction.zip lambdaTestFunction/*
 aws lambda update-function-code --function-name lambdaTestFunction --zip-file fileb://lambdaTestFunction.zip
-
 ```
