@@ -41,11 +41,12 @@ If there is no errors and you see a list, everythings good so far.
 ```bash
 sudo yum update
 sudo yum install gcc44 gcc-c++ libgcc44 cmake –y
-wget https://github.com/Itseez/opencv/archive/3.1.0.zip
+wget https://github.com/Itseez/opencv/archive/3.0.0.zip
 mkdir opencv_install
 mkdir opencv_example
-unzip 3.1.0.zip –d opencv_install/ && cd opencv_install
-cmake -D CMAKE_BUILD_TYPE=RELEASE -D BUILD_SHARED_LIBS=NO -D CMAKE_INSTALL_PREFIX=~/opencv opencv-3.1.0/
+cd opencv_install
+unzip ~/3.0.0.zip
+cmake -D CMAKE_BUILD_TYPE=RELEASE -D BUILD_SHARED_LIBS=NO -D CMAKE_INSTALL_PREFIX=~/opencv opencv-3.0.0/
 make && make install
 cd ~/lambdaTestFunction
 npm init # then fill out stuff
