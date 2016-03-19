@@ -47,4 +47,6 @@ mkdir opencv_example
 unzip 3.1.0.zip –d opencv_install/ && cd opencv_install
 cmake -D CMAKE_BUILD_TYPE=RELEASE -D BUILD_SHARED_LIBS=NO -D CMAKE_INSTALL_PREFIX=~/opencv opencv-3.1.0/
 make && make install
+cd ~/lambdaTestFunction
+PKG_CONFIG_PATH=~/opencv/lib/pkgconfig/ npm install opencv
 ```
