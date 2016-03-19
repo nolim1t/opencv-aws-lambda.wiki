@@ -62,11 +62,11 @@ aws lambda create-function --function-name lambdaTestFunction \
 --handler index.handler \
 --description "Test lambda function" \
 --role arn:aws:iam::518627074072:role/lambda_and_s3 \
---zip-file fileb://lambdaTestFunction.zip
+--zip-file fileb://../lambdaTestFunction.zip
 ```
 ### For updates
 ```bash
 cd ~/lambdaTestFunction
 zip -r ~/lambdaTestFunction.zip *
-aws lambda update-function-code --function-name lambdaTestFunction --zip-file fileb://lambdaTestFunction.zip
+aws lambda update-function-code --function-name lambdaTestFunction --zip-file fileb://../lambdaTestFunction.zip
 ```
