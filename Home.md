@@ -57,7 +57,12 @@ PKG_CONFIG_PATH=~/opencv/lib/pkgconfig/ npm install opencv
 ```bash
 cd ~
 zip lambdaTestFunction.zip lambdaTestFunction/*
-aws lambda create-function --function-name lambdaTestFunction --runtime nodejs --handler index.handler --role arn:aws:iam::518627074072:role/lambda_and_s3 --zip-file fileb://lambdaTestFunction.zip
+aws lambda create-function --function-name lambdaTestFunction \
+--runtime nodejs \
+--handler index.handler \
+--description "Test lambda function" \
+--role arn:aws:iam::518627074072:role/lambda_and_s3 \
+--zip-file fileb://lambdaTestFunction.zip
 ```
 ### For updates
 ```bash
