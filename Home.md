@@ -48,7 +48,8 @@ unzip 3.1.0.zip –d opencv_install/ && cd opencv_install
 cmake -D CMAKE_BUILD_TYPE=RELEASE -D BUILD_SHARED_LIBS=NO -D CMAKE_INSTALL_PREFIX=~/opencv opencv-3.1.0/
 make && make install
 cd ~/lambdaTestFunction
-PKG_CONFIG_PATH=~/opencv/lib/pkgconfig/ npm install opencv
+npm init # then fill out stuff
+PKG_CONFIG_PATH=~/opencv/lib/pkgconfig/ npm install opencv --save
 ```
 ## Deploy the lambda
 * Assuming role **arn:aws:iam::518627074072:role/lambda_and_s3** has been created
