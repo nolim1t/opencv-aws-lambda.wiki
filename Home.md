@@ -19,11 +19,11 @@ And then log in and do
 nvm ls-remote
 ```
 
-and then install the latest version.
+and then install the **0.10.33** (The version must be exact).
 For example
 
 ```bash
-nvm install v5.0.0
+nvm install v0.10.33
 ```
 then do
 
